@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fadi Khlifat - Assignment #1 – HTML & GitHub</title>
+  </head>
+
+  <body>
+    <header>
+      <h1 style="text-align: center">Fadi Khlifat</h1>
+      <nav style="text-align: center">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>About Me</h2>
+        <figure>
+          <img src="#image" alt="PIC" width="200" />
+          <figcaption>Irbid, Jordan</figcaption>
+        </figure>
+        <p>
+          Computer Science graduate from
+          <span>Al-Balqa Applied University</span> working on
+          <a href="https://github.com/FArybak"
+            >backend and full-stack web apps</a
+          >
+        </p>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>Git and GitHub</li>
+          <li>C# and SQL Server</li>
+        </ul>
+
+        <h2>Setup Steps</h2>
+        <ol>
+          <li>Init the repo</li>
+          <li>Stage and commit</li>
+          <li>Push to main</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <article>
+          <h3>Tadreebcom API</h3>
+          <p>Internship matching backend built with .NET and SQL Server.</p>
+        </article>
+        <article>
+          <h3>Banking System API</h3>
+          <p>REST API with validation and balance checks.</p>
+        </article>
+      </section>
+
+      <aside>
+        <h2>Note</h2>
+        <div>
+          <p>ENG. Malek Qandeel IS THE BEST TRIANER</p>
+        </div>
+      </aside>
+
+      <section>
+        <h2>Contact</h2>
+        <form method="post">
+          <div>
+            <label for="name">Name</label>
+            <input name="name" type="text" required />
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input name="email" type="email" required />
+          </div>
+
+          <div>
+            <label for="age">Age</label>
+            <input name="age" type="number" min="18" max="100" />
+          </div>
+
+          <fieldset>
+            <legend>Contact</legend>
+            <label
+              ><input type="radio" name="contact" value="email" /> Email</label
+            >
+            <label
+              ><input type="radio" name="contact" value="phone" /> Phone</label
+            >
+          </fieldset>
+
+          <div>
+            <label for="topic">Topic</label>
+            <select>
+              <option value="project">Project</option>
+              <option value="other">No Project</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message">Message</label>
+            <textarea name="message" rows="4"></textarea>
+          </div>
+
+          <div>
+            <label
+              ><input type="checkbox" name="subscribe" value="yes" /> Subscribe
+              to updates</label
+            >
+          </div>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© Copyright 2026</p>
+    </footer>
+  </body>
+</html>
